@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "notes": 4,
+    "errors": 0,
+    "warnings": 4,
+    "infos": 0
+  },
+  "issues": [
+    {
+      "severity": "WARN",
+      "code": "MISSING_LIMITATIONS",
+      "file": "chen2025.md",
+      "key": "chen2025",
+      "message": "note has no limitations field",
+      "hint": "Record limitations to make the comparison useful."
+    },
+    {
+      "severity": "WARN",
+      "code": "MISSING_LIMITATIONS",
+      "file": "lee2023.md",
+      "key": "lee2023",
+      "message": "note has no limitations field",
+      "hint": "Record limitations to make the comparison useful."
+    },
+    {
+      "severity": "WARN",
+      "code": "DUPLICATE_TITLE",
+      "file": "smith2024.md",
+      "key": "smith2024",
+      "message": "title duplicates 'chen2025': Robust Navigation with Seeds",
+      "hint": "Check whether two notes describe the same paper."
+    },
+    {
+      "severity": "WARN",
+      "code": "MISSING_FIELD",
+      "file": "wang2022.md",
+      "key": "wang2022",
+      "message": "missing required field 'metrics'",
+      "hint": "Fill the field so the comparison matrix is complete."
+    }
+  ],
+  "entries": [
+    {
+      "file": "chen2025.md",
+      "key": "chen2025",
+      "title": "Robust Navigation with Seeds",
+      "year": "2025",
+      "venue": "ICLR",
+      "method": "SeedNav++",
+      "limitations": "",
+      "url": "",
+      "datasets": [
+        "NavHard"
+      ],
+      "metrics": [
+        "success_rate",
+        "latency_ms"
+      ]
+    },
+    {
+      "file": "lee2023.md",
+      "key": "lee2023",
+      "title": "Multi-Agent Path Planning at Scale",
+      "year": "2023",
+      "venue": "ICRA",
+      "method": "ScalePlan",
+      "limitations": "",
+      "url": "",
+      "datasets": [
+        "MAPF-Bench"
+      ],
+      "metrics": [
+        "success_rate",
+        "makespan"
+      ]
+    },
+    {
+      "file": "smith2024.md",
+      "key": "smith2024",
+      "title": "Robust Navigation with Seeds",
+      "year": "2024",
+      "venue": "NeurIPS",
+      "method": "SeedNav",
+      "limitations": "Only simulated environments; no real-robot validation.",
+      "url": "",
+      "datasets": [
+        "NavHard",
+        "NavEasy"
+      ],
+      "metrics": [
+        "success_rate",
+        "collision_rate"
+      ]
+    },
+    {
+      "file": "wang2022.md",
+      "key": "wang2022",
+      "title": "Efficient Trajectory Prediction",
+      "year": "2022",
+      "venue": "CoRL",
+      "method": "TrajLite",
+      "limitations": "Short-horizon prediction only.",
+      "url": "",
+      "datasets": [
+        "TrajSet"
+      ],
+      "metrics": []
+    }
+  ]
+}

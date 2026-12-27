@@ -1,0 +1,4 @@
+interface:
+  display_name: "LitMatrix"
+  short_description: "Turn paper notes into a comparison matrix"
+  default_prompt: "Use $lit-matrix to turn these paper notes into a comparison matrix, audit missing fields, and export Markdown, CSV, and LaTeX."
